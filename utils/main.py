@@ -44,7 +44,7 @@ def filtrar_exames_por_periodo(lista_textos, mes=1, ano=2026):
     Usando expressões regulares aqui.
     """
     exames_filtrados = []
-    data_corte = datetime(ano, mes, 1)
+    data_corte = datetime.date.today()
 
     for texto in lista_textos:
         match = re.search(r'(\d{2}\.\d{2}\.\d{2,4})', texto)
