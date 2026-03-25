@@ -1,0 +1,1 @@
+# Endpoints que não são públicos

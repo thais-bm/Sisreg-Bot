@@ -1,0 +1,1 @@
+# Modelos pydantic para validação de dados

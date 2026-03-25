@@ -1,0 +1,1 @@
+# Logica de negocio separada das rotas de API
